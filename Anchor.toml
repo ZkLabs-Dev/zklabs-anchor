@@ -1,0 +1,15 @@
+[workspace]
+members = [
+  "programs/zkbound",
+  "programs/zkvaults",
+  "programs/zknft"
+]
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.devnet]
+zkbound = "ZkBnd111111111111111111111111111111111111111"
+zkvaults = "ZkVlt111111111111111111111111111111111111111"
+zknft = "ZkNft1111111111111111111111111111111111111111"

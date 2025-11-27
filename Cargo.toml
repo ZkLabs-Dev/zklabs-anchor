@@ -1,0 +1,6 @@
+[workspace]
+members = [
+  "programs/zkbound",
+  "programs/zkvaults",
+  "programs/zknft"
+]
